@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/01-documentation/project-management/submitting-completed-work/","title":"📄 Submitting Completed Work","tags":["note","completed"],"dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateCreated":"Saturday, 31-10-2026, 10:57 PM","keywords":null,"emblem":"📄","title":"📄 Submitting Completed Work"}}
+{"dg-publish":true,"permalink":"/01-documentation/project-management/submitting-completed-work/","title":"📄 Submitting Completed Work","tags":["note","completed"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-07T15:43:22.000+01:00","dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateCreated":"Saturday, 31-10-2026, 10:57 PM","keywords":null,"emblem":"📄","title":"📄 Submitting Completed Work"}}
 ---
 
 << [[01-Documentation/Dashboards/documentation dashboard\|documentation dashboard]]

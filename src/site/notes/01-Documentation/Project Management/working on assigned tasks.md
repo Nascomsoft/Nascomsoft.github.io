@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/01-documentation/project-management/working-on-assigned-tasks/","title":"📄 Working on Assigned Tasks","tags":["note","in-progress"],"dg-note-properties":{"aliases":null,"tags":["note","in-progress"],"dateCreated":"Sat, 31-10-2026, 10:35 PM","keywords":null,"emblem":"📄","title":"📄 Working on Assigned Tasks"}}
+{"dg-publish":true,"permalink":"/01-documentation/project-management/working-on-assigned-tasks/","title":"📄 Working on Assigned Tasks","tags":["note","in-progress"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-07T15:43:22.000+01:00","dg-note-properties":{"aliases":null,"tags":["note","in-progress"],"dateCreated":"Sat, 31-10-2026, 10:35 PM","keywords":null,"emblem":"📄","title":"📄 Working on Assigned Tasks"}}
 ---
 
 << [[01-Documentation/Dashboards/documentation dashboard\|documentation dashboard]]

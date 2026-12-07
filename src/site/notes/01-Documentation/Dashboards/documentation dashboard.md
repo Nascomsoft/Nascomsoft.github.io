@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/01-documentation/dashboards/documentation-dashboard/","title":"🎛️ Documentation Hub","tags":["dashboard","completed"],"dg-note-properties":{"dateCreated":"Tue, 19-05-2026, 07:50 PM","tags":["dashboard","completed"],"banner":"[[02-Resources/Images/Banners/documentation.jpg]]","banner-x":49,"banner-y":36,"emblem":"🎛️","title":"🎛️ Documentation Hub"}}
+{"dg-publish":true,"permalink":"/01-documentation/dashboards/documentation-dashboard/","title":"🎛️ Documentation Hub","tags":["dashboard","completed"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-07T17:57:04.000+01:00","dg-note-properties":{"dateCreated":"Tue, 19-05-2026, 07:50 PM","tags":["dashboard","completed"],"banner":"[[02-Resources/Images/Banners/documentation.jpg]]","banner-x":49,"banner-y":36,"emblem":"🎛️","title":"🎛️ Documentation Hub"}}
 ---
 
 << [[Launchpad\|Launchpad]]

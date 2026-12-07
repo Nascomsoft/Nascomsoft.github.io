@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/01-documentation/dashboards/project-and-tasks-management-dashboard/","title":"🎛️ Project & Task Management","tags":["dashboard"],"dg-note-properties":{"aliases":["project and tasks dashboard"],"dateCreated":"Sat, 31-10-2026, 03:02 PM","tags":["dashboard"],"banner":"[[02-Resources/Images/Banners/Project board.png]]","cssclasses":["full-view"],"banner-x":49,"banner-y":36,"emblem":"🎛️","title":"🎛️ Project & Task Management"}}
+{"dg-publish":true,"permalink":"/01-documentation/dashboards/project-and-tasks-management-dashboard/","title":"🎛️ Project & Task Management","tags":["dashboard"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-07T17:02:41.000+01:00","dg-note-properties":{"aliases":["project and tasks dashboard"],"dateCreated":"Sat, 31-10-2026, 03:02 PM","tags":["dashboard"],"banner":"[[02-Resources/Images/Banners/Project board.png]]","cssclasses":["full-view"],"banner-x":49,"banner-y":36,"emblem":"🎛️","title":"🎛️ Project & Task Management"}}
 ---
 
 ## 🎯 All Active Projects

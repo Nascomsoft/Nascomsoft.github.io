@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/01-documentation/project-management/project-and-task-assignment-guide/","title":"📄 Project and Task Assignment Guide","tags":["note","completed"],"dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateCreated":"Sat, 31-10-2026, 11:39 PM","keywords":null,"emblem":"📄","title":"📄 Project and Task Assignment Guide"}}
+{"dg-publish":true,"permalink":"/01-documentation/project-management/project-and-task-assignment-guide/","title":"📄 Project and Task Assignment Guide","tags":["note","completed"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-07T15:39:12.000+01:00","dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateCreated":"Sat, 31-10-2026, 11:39 PM","keywords":null,"emblem":"📄","title":"📄 Project and Task Assignment Guide"}}
 ---
 
 << [[01-Documentation/Dashboards/documentation dashboard\|documentation dashboard]]

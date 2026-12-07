@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/01-documentation/project-management/pcloud-workflow-and-collaboration-guide/","tags":["note","completed"],"dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateCreated":"Sat, 31-10-2026, 08:19 PM","keywords":["project managment","documentation"],"emblem":"📄"}}
+{"dg-publish":true,"permalink":"/01-documentation/project-management/pcloud-workflow-and-collaboration-guide/","tags":["note","completed"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-07T15:43:22.000+01:00","dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateCreated":"Sat, 31-10-2026, 08:19 PM","keywords":["project managment","documentation"],"emblem":"📄"}}
 ---
 
 >[!info] Quick Links
