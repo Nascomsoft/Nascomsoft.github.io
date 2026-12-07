@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/01-documentation/dashboards/documentation-dashboard/","title":"🎛️ Documentation Hub","tags":["in-progress","dashboard"],"dg-note-properties":{"aliases":["documentation"],"dateCreated":"Tue, 19-05-2026, 07:50 PM","tags":["in-progress","dashboard"],"banner":"[[02-Resources/Images/Banners/documentation.jpg]]","cssclasses":["full-view"],"banner-x":49,"banner-y":36,"emblem":"🎛️","status":"in-progress","title":"🎛️ Documentation Hub"}}
 ---
 
-<< [[Homepage\|Homepage]]
+<< [[Launchpad\|Launchpad]]
 
 ---
 >[!danger] Please Read Carefully
