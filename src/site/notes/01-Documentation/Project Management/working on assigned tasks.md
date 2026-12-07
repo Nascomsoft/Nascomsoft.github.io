@@ -18,7 +18,7 @@ This guide explains how to approach assigned tasks, organise your work, and comm
 > [!danger] Before You Begin  
 > Make sure you have reviewed your weekly task assignment and obtained the necessary project resources.
 > 
-> If you have not done so, read [[03-Inbox/accessing project resources\|accessing project resources]] first.
+> If you have not done so, read [[01-Documentation/Project Management/accessing project resources\|accessing project resources]] first.
 
 ---
 ## 1. Understanding Your Task Assignment

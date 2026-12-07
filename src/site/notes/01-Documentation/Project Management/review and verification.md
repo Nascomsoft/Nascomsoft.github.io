@@ -295,7 +295,7 @@ No. Official task completion is confirmed and recorded by the Project Manager.
 
 If you encounter problems accessing project resources, uploading files, or using pCloud, consult the troubleshooting guide.
 
-**Continue Reading:** [[03-Inbox/pCloud troubleshooting\|pCloud troubleshooting]]
+**Continue Reading:** [[01-Documentation/Project Management/pCloud troubleshooting\|pCloud troubleshooting]]
 
 For guidance on documenting technical work, see [[Project Documentation Guidelines\|Project Documentation Guidelines]].
 

@@ -146,7 +146,7 @@ For further assistance, consult the following resources:
 
 Once your account is ready and you have access to your assigned project folder, the next step is learning how to locate and download the resources required for your tasks.
 
-**Continue Reading:** [[03-Inbox/accessing project resources\|accessing project resources]]
+**Continue Reading:** [[01-Documentation/Project Management/accessing project resources\|accessing project resources]]
 
 ---
 

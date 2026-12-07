@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/01-documentation/project-management/staff-weekly-reporting-and-submission-guidelines/","title":"Staff Weekly Reporting Guidelines & Submission Procedure","tags":["note"],"dg-note-properties":{"aliases":null,"tags":["note"],"dateCreated":"Mon, 07-12-2026, 03:50 PM","keywords":["project managment","staff-report"],"emblem":"📄","title":"Staff Weekly Reporting Guidelines & Submission Procedure"}}
+{"dg-publish":true,"permalink":"/01-documentation/project-management/staff-weekly-reporting-and-submission-guidelines/","title":"Staff Weekly Reporting Guidelines & Submission Procedure","tags":["note","completed"],"dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateCreated":"Mon, 07-12-2026, 03:50 PM","keywords":["project managment","staff-report"],"emblem":"📄","title":"Staff Weekly Reporting Guidelines & Submission Procedure"}}
 ---
 
 << [[01-Documentation/Dashboards/documentation dashboard\|documentation dashboard]]
@@ -218,7 +218,7 @@ If no work was performed during the weekend, indicate **N/A**.
 
 If you worked on Saturday but not Sunday, complete the Saturday subsection and indicate N/A under Sunday.
 
->[!info] **Note**
+>[!info] **Please Note**
 >The inclusion of weekend reporting does not mean that employees are required to work during weekends.
 >
 >This section is intended to ensure that all official work carried out within the reporting period is properly documented.
