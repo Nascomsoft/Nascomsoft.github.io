@@ -1,10 +1,13 @@
 ---
-{"dg-publish":true,"permalink":"/01-documentation/dashboards/project-and-tasks-management-dashboard/","title":"🎛️ Project & Task Management","tags":["dashboard"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-07T17:02:41.000+01:00","dg-note-properties":{"aliases":["project and tasks dashboard"],"dateCreated":"Sat, 31-10-2026, 03:02 PM","tags":["dashboard"],"banner":"[[02-Resources/Images/Banners/Project board.png]]","cssclasses":["full-view"],"banner-x":49,"banner-y":36,"emblem":"🎛️","title":"🎛️ Project & Task Management"}}
+{"dg-publish":true,"permalink":"/01-documentation/dashboards/project-and-tasks-management-dashboard/","title":"🎛️ Project & Task Management","tags":["dashboard"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-09T17:59:45.000+01:00","dg-note-properties":{"aliases":["project and tasks dashboard"],"dateRecieved":"2026-10-31","tags":["dashboard"],"banner":"[[02-Resources/Images/Banners/Project board.png]]","cssclasses":["full-view"],"banner-x":49,"banner-y":36,"emblem":"🎛️","title":"🎛️ Project & Task Management"}}
 ---
 
 ## 🎯 All Active Projects
-| Project | Time active |
-| ------- | ----------- |
+| Project                                                                                                                   | Time active |
+| ------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| [[01-Documentation/Project-Briefs/electronic room security alarm system\|electronic room security alarm system]]       | 1.3 months  |
+| [[01-Documentation/Project-Briefs/car theft alarm system with GPS tracking\|car theft alarm system with GPS tracking]] | 1.3 months  |
+| [[01-Documentation/Project-Briefs/automated street light system\|automated street light system]]                       | 1.3 months  |
 
 { .block-language-dataview}
 

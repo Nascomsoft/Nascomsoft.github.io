@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/01-documentation/productivity-tips/productivity-tips/","title":"Productivity Tips","tags":["dashboard","in-progress"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-07T17:56:00.000+01:00","dg-note-properties":{"aliases":null,"tags":["dashboard","in-progress"],"dateCreated":"Mon, 07-12-2026, 05:54 PM","keywords":["productivity","personal-development"],"emblem":"📄","title":"Productivity Tips"}}
+{"dg-publish":true,"permalink":"/01-documentation/productivity-tips/productivity-tips/","title":"Productivity Tips","tags":["dashboard","in-progress"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-09T17:59:45.000+01:00","dg-note-properties":{"aliases":null,"tags":["dashboard","in-progress"],"dateRecieved":"2026-12-07","keywords":["productivity","personal-development"],"emblem":"📄","title":"Productivity Tips"}}
 ---
 
 Practical guides and tools to help employees improve productivity, organise information, and work more efficiently.

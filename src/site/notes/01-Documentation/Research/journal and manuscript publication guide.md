@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/01-documentation/research/journal-and-manuscript-publication-guide/","tags":["in-progress","documentation/research"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-07T15:43:22.000+01:00","dg-note-properties":{"aliases":null,"dateCreated":"Mon, 11-05-2026, 05:02 PM","tags":["in-progress","documentation/research"],"keywords":["journal","manuscript","publication","guide"],"collection":["[[published content.base]]","[[research writing notes.base]]"]}}
+{"dg-publish":true,"permalink":"/01-documentation/research/journal-and-manuscript-publication-guide/","tags":["in-progress","documentation/research"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-09T17:59:45.000+01:00","dg-note-properties":{"aliases":null,"dateRecieved":"2026-05-11","tags":["in-progress","documentation/research"],"keywords":["journal","manuscript","publication","guide"],"collection":["[[published content.base]]","[[research writing notes.base]]"]}}
 ---
 
 [[03-Inbox/writing a publication manuscript\|writing a publication manuscript]]
