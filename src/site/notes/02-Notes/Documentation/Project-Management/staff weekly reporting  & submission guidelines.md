@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/02-notes/documentation/project-management/staff-weekly-reporting-and-submission-guidelines/","title":"Staff Weekly Reporting Guidelines & Submission Procedure","tags":["note","completed"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-10T14:38:36.000+01:00","dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateRecieved":"2026-12-07","keywords":["project managment","staff-report"],"emblem":"📄","title":"Staff Weekly Reporting Guidelines & Submission Procedure"}}
+{"dg-publish":true,"permalink":"/02-notes/documentation/project-management/staff-weekly-reporting-and-submission-guidelines/","title":"Staff Weekly Reporting Guidelines & Submission Procedure","tags":["note","completed"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-13T02:09:23.000+01:00","dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateRecieved":"2026-12-07","keywords":["project managment","staff-report"],"emblem":"📄","title":"Staff Weekly Reporting Guidelines & Submission Procedure"}}
 ---
 
 << [[01-About-System/Dashboards/documentation dashboard\|documentation dashboard]]
@@ -7,7 +7,7 @@
 ---
 >[!info] **Quick Links**
 >- [Templates Folder](https://e.pcloud.link/publink/show?code=kZRsD07Zp1RQeQNg7j8sEJaSm4wb9baLQWN8oBCJ4lmjvJTIh0OJ)
->- [Submissions Folder](https://e.pcloud.link/publink/show?code=kZQ2D07Zoq3CH5xECfkOY0hhGary1kbS7TeCFGkBha3xk2lO2fQp)
+>- [Submissions Folder](https://e.pcloud.com/#/puplink?code=JNi7ZtEjpxCSj01bfjtISSzQtqzjus16k)
 
 ---
 >[!danger] ⚠️ **PLEASE READ THE FULL INSTRUCTIONS BEFORE COMPLETING AND SUBMITTING YOUR WEEKLY REPORT.**
