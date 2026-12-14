@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/01-resources/notes/project-management/project-and-task-management-workflow/","title":"Project & Task Management Workflow","tags":["in-progress","dashboard"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-09T17:59:45.000+01:00","dg-note-properties":{"aliases":null,"tags":["in-progress","dashboard"],"dateRecieved":"2026-12-07","keywords":["project managment"],"emblem":"📄","title":"Project & Task Management Workflow"}}
+{"dg-publish":true,"permalink":"/01-resources/notes/project-management/project-and-task-management-workflow/","title":"Project & Task Management Workflow","tags":["in-progress","dashboard"],"dg-note-properties":{"aliases":null,"tags":["in-progress","dashboard"],"dateRecieved":"2026-12-07","keywords":["project managment"],"emblem":"📄","title":"Project & Task Management Workflow"}}
 ---
 
 To improve project coordination, file accessibility, and documentation, NASCOMSOFT uses an online **Project and Task Management Dashboard** alongside **pCloud** for project file storage and collaboration.

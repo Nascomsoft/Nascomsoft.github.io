@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/01-resources/notes/project-management/accessing-project-resources/","title":"📄 Accessing Project Resources","tags":["note","completed"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-14T12:23:47.000+01:00","dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateRecieved":"2026-10-31","keywords":null,"emblem":"📄","title":"📄 Accessing Project Resources"}}
+{"dg-publish":true,"permalink":"/01-resources/notes/project-management/accessing-project-resources/","title":"📄 Accessing Project Resources","tags":["note","completed"],"dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateRecieved":"2026-10-31","keywords":null,"emblem":"📄","title":"📄 Accessing Project Resources"}}
 ---
 
 << [[Homepage\|Homepage]]

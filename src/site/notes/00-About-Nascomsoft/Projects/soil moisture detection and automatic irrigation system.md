@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/00-about-nascomsoft/projects/soil-moisture-detection-and-automatic-irrigation-system/","title":"🎯 Soil Moisture Detection and Automatic Irrigation System","tags":["project","in-progress"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-11-03T19:25:43.000+01:00","dg-note-properties":{"aliases":null,"keywords":null,"tags":["project","in-progress"],"dataCreated":"Tuesday, 03-11-2026, 5:00 PM","emblem":"🎯","title":"🎯 Soil Moisture Detection and Automatic Irrigation System"}}
+{"dg-publish":true,"permalink":"/00-about-nascomsoft/projects/soil-moisture-detection-and-automatic-irrigation-system/","title":"🎯 Soil Moisture Detection and Automatic Irrigation System","tags":["project","in-progress"],"dg-note-properties":{"aliases":null,"keywords":null,"tags":["project","in-progress"],"dataCreated":"Tuesday, 03-11-2026, 5:00 PM","emblem":"🎯","title":"🎯 Soil Moisture Detection and Automatic Irrigation System"}}
 ---
 
 << [Task Assignment Dashboard](https://nascomsoft.github.io/00-dashboards/tasks-assignment-dashboard/) | [[Documentation Index\|Documentation Index]] >>

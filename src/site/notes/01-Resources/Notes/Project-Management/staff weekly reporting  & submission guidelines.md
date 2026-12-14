@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/01-resources/notes/project-management/staff-weekly-reporting-and-submission-guidelines/","title":"Staff Weekly Reporting Guidelines & Submission Procedure","tags":["note","completed"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-14T12:24:54.000+01:00","dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateRecieved":"2026-12-07","keywords":["project managment","staff-report"],"emblem":"📄","title":"Staff Weekly Reporting Guidelines & Submission Procedure"}}
+{"dg-publish":true,"permalink":"/01-resources/notes/project-management/staff-weekly-reporting-and-submission-guidelines/","title":"Staff Weekly Reporting Guidelines & Submission Procedure","tags":["note","completed"],"dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateRecieved":"2026-12-07","keywords":["project managment","staff-report"],"emblem":"📄","title":"Staff Weekly Reporting Guidelines & Submission Procedure"}}
 ---
 
 << [[Homepage\|Homepage]]

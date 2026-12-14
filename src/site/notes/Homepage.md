@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/homepage/","title":"🎛️ Homepage","pinned":true,"tags":["gardenEntry"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-14T12:19:55.000+01:00","dg-note-properties":{"banner":"[[01-Resources/Images/Banners/nascomsoft-banner.png]]","banner-x":24,"banner-y":46,"banner-radius":21,"banner-height":370,"banner-fade":-5,"content-start":350,"vf_pinned":true,"emblem":"🎛️","title":"🎛️ Homepage"}}
+{"dg-publish":true,"permalink":"/homepage/","title":"🎛️ Homepage","pinned":true,"tags":["gardenEntry"],"dg-note-properties":{"banner":"[[01-Resources/Images/Banners/nascomsoft-banner.png]]","banner-x":24,"banner-y":46,"banner-radius":21,"banner-height":370,"banner-fade":-5,"content-start":350,"vf_pinned":true,"emblem":"🎛️","title":"🎛️ Homepage"}}
 ---
 
 >[!danger] Please Read Carefully

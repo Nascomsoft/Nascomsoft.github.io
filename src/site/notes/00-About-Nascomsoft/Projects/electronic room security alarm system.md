@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/00-about-nascomsoft/projects/electronic-room-security-alarm-system/","title":"🎯 Electronic Room Security Alarm System","tags":["project","in-progress"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-11-03T18:02:11.000+01:00","dg-note-properties":{"aliases":null,"keywords":null,"tags":["project","in-progress"],"dataCreated":"Tuesday, 03-11-2026, 5:00 PM","emblem":"🎯","title":"🎯 Electronic Room Security Alarm System","start-date":"2026-11-02"}}
+{"dg-publish":true,"permalink":"/00-about-nascomsoft/projects/electronic-room-security-alarm-system/","title":"🎯 Electronic Room Security Alarm System","tags":["project","in-progress"],"dg-note-properties":{"aliases":null,"keywords":null,"tags":["project","in-progress"],"dataCreated":"Tuesday, 03-11-2026, 5:00 PM","emblem":"🎯","title":"🎯 Electronic Room Security Alarm System","start-date":"2026-11-02"}}
 ---
 
 << [Task Assignment Dashboard](https://nascomsoft.github.io/00-dashboards/tasks-assignment-dashboard/) | [[Documentation Index\|Documentation Index]] >>
