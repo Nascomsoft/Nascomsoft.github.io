@@ -133,6 +133,22 @@
         "src/plugins/theme-toggle/tests/tikz.test.cjs",
         "src/plugins/theme-toggle/tests/video.test.cjs"
       ]
+    },
+    "banners": {
+      "repo": "oleeskild/garden-plugin-banners",
+      "installedVersion": "1.1.0",
+      "installedRef": "v1.1.0",
+      "installedAt": "2026-12-14T14:36:51.805Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/banners/README.md",
+        "src/plugins/banners/garden-plugin.json",
+        "src/plugins/banners/index.js",
+        "src/plugins/banners/screenshot.png",
+        "src/plugins/banners/styles/banners.css",
+        "src/plugins/banners/templates/banner.njk",
+        "src/plugins/banners/templates/head.njk"
+      ]
     }
   }
 }
