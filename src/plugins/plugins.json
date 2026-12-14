@@ -17,10 +17,10 @@
         "src/plugins/sidebar-controls/templates/head.njk"
       ],
       "settings": {
-        "toggleFileTree": false,
-        "toggleSidebar": true,
+        "toggleFileTree": true,
+        "toggleSidebar": false,
         "buttonPosition": "corners",
-        "sidebarPosition": "content",
+        "sidebarPosition": "edge",
         "remember": true
       }
     },
