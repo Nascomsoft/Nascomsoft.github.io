@@ -1,11 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/01-resources/notes/project-management/getting-started-with-p-cloud/","title":"📄 Getting Started with pCloud","tags":["note","completed"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-09T17:59:45.000+01:00","dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateRecieved":"2026-10-31","keywords":null,"emblem":"📄","title":"📄 Getting Started with pCloud"}}
+{"dg-publish":true,"permalink":"/01-resources/notes/project-management/getting-started-with-p-cloud/","title":"📄 Getting Started with pCloud","tags":["note","completed"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-14T12:24:16.000+01:00","dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateRecieved":"2026-10-31","keywords":null,"emblem":"📄","title":"📄 Getting Started with pCloud"}}
 ---
 
-<< [[01-Resources/Dashboards/documentation dashboard\|documentation dashboard]]
+<< [[Homepage\|Homepage]]
 
 ---
-
 >[!info] Quick Links
 >- [How to Invite Users to a Folder](https://help.pcloud.com/article/invite-to-folder)
 >- [Managing pCloud Account Settings](https://help.pcloud.com/article/managing-account-settings)

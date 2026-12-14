@@ -1,11 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/01-resources/notes/project-management/submitting-completed-work/","title":"📄 Submitting Completed Work","tags":["note","completed"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-09T17:59:45.000+01:00","dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateRecieved":"2026-10-31","keywords":null,"emblem":"📄","title":"📄 Submitting Completed Work"}}
+{"dg-publish":true,"permalink":"/01-resources/notes/project-management/submitting-completed-work/","title":"📄 Submitting Completed Work","tags":["note","completed"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-14T12:25:05.000+01:00","dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateRecieved":"2026-10-31","keywords":null,"emblem":"📄","title":"📄 Submitting Completed Work"}}
 ---
 
-<< [[01-Resources/Dashboards/documentation dashboard\|documentation dashboard]]
+<< [[Homepage\|Homepage]]
 
 ---
-
 >[!info] Quick Links
 >- [NASCOMSOFT Task Assignment Dashboard](https://nascomsoft.github.io/01-dashboards/tasks-assignment-dashboard/)
 >- [pCloud Web Application](https://my.pcloud.com/)
