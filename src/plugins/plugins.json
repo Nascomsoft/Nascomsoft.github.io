@@ -35,21 +35,6 @@
         "src/plugins/sidebar-controls/templates/footer.njk",
         "src/plugins/sidebar-controls/templates/head.njk"
       ]
-    },
-    "horizontal-blocks": {
-      "repo": "juanduranmmm-cell/garden-plugin-horizontal-blocks",
-      "installedVersion": "1.4.0",
-      "installedRef": "v1.4.0",
-      "installedAt": "2026-12-13T01:30:35.384Z",
-      "enabled": true,
-      "files": [
-        "src/plugins/horizontal-blocks/README.md",
-        "src/plugins/horizontal-blocks/garden-plugin.json",
-        "src/plugins/horizontal-blocks/index.js",
-        "src/plugins/horizontal-blocks/screenshot.png",
-        "src/plugins/horizontal-blocks/styles.css",
-        "src/plugins/horizontal-blocks/templates/reading-time.njk"
-      ]
     }
   }
 }
