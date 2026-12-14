@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/01-resources/notes/project-management/staff-weekly-reporting-and-submission-guidelines/","title":"Staff Weekly Reporting Guidelines & Submission Procedure","tags":["note","completed"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-14T09:07:05.000+01:00","dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateRecieved":"2026-12-07","keywords":["project managment","staff-report"],"emblem":"📄","title":"Staff Weekly Reporting Guidelines & Submission Procedure"}}
+{"dg-publish":true,"permalink":"/01-resources/notes/project-management/staff-weekly-reporting-and-submission-guidelines/","title":"Staff Weekly Reporting Guidelines & Submission Procedure","tags":["note","completed"],"created":"1970-01-01T01:00:00.000+01:00","updated":"2026-12-14T09:12:14.000+01:00","dg-note-properties":{"aliases":null,"tags":["note","completed"],"dateRecieved":"2026-12-07","keywords":["project managment","staff-report"],"emblem":"📄","title":"Staff Weekly Reporting Guidelines & Submission Procedure"}}
 ---
 
 << [[01-Resources/Dashboards/documentation dashboard\|documentation dashboard]]
@@ -300,7 +300,7 @@ If there are no upcoming projects or planned activities to report, indicate **No
 
 All completed weekly reports should be uploaded to the designated Staff Weekly Reports folder.
 
-**Designated Folder:** [pCloud Submission Folder](https://e.pcloud.link/publink/show?code=kZQ2D07Zoq3CH5xECfkOY0hhGary1kbS7TeCFGkBha3xk2lO2fQp)
+**Designated Folder:** [pCloud Submission Folder](https://e.pcloud.com/#/puplink?code=JNi7ZtEjpxCSj01bfjtISSzQtqzjus16k)
 
 >[!warning]  Ensure to submit to the designated folder, do not upload weekly reports to unrelated project folders or general project submission folders.
 
