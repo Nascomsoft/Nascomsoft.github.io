@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/01-resources/dashboards/project-and-tasks-management-dashboard/","title":"🎛️ Project & Task Management","tags":["dashboard"],"dg-note-properties":{"aliases":["project and tasks dashboard"],"dateRecieved":"2026-10-31","tags":["dashboard"],"banner":"[[01-Resources/Images/Banners/Project board.png]]","cssclasses":["full-view"],"banner-x":49,"banner-y":36,"emblem":"🎛️","title":"🎛️ Project & Task Management"}}
+{"dg-publish":true,"permalink":"/01-resources/dashboards/project-and-tasks-management-dashboard/","title":"🎛️ Project & Task Management","tags":["dashboard"],"ctime":"1970-01-01T01:00:00.000+01:00","mtime":"2026-12-14T17:34:20.000+01:00","dg-note-properties":{"aliases":["project and tasks dashboard"],"dateRecieved":"2026-10-31","tags":["dashboard"],"banner":"[[01-Resources/Images/Banners/Project board.png]]","cssclasses":["full-view"],"banner-x":49,"banner-y":36,"emblem":"🎛️","title":"🎛️ Project & Task Management"}}
 ---
 
 ## 🎯 All Active Projects
@@ -12,31 +12,143 @@
 { .block-language-dataview}
 
 ---
-## ✅ Assigned Tasks
 
-> [!info] PLEASE NOTE
-> **Quick Links**
-> - For complaints or concerns regarding assigned tasks, see [[Task Complaints and Blockers\|Task Complaints and Blockers]].
-> - To access project resources, visit the [[Public Drive\|Public Drive]] or the relevant project folder.
->
-> ---
-> **Task Execution and Review**
-> - A work package is only considered completed after the Project Manager verifies the deliverable.
-> - The Project Manager uses the **PM Feedback / Review** column to communicate observations, corrections, and outstanding requirements.
-> - Employees are expected to review feedback and make the necessary changes.
-> - Work may move between implementation, review, and correction as necessary.
-> - Employees should notify the Project Manager when their work is ready for review.
-> - Refer to the associated project folder for relevant resources, supporting documents, and additional information.
-
----
-### Overdue / Not Completed
-
->[!Failure]  NO OVERDUE TASKS
-
-----
-### In-progress
-
->[!tip] Week 45
->- [[zipporah.pdf\|zipporah.pdf]]
->- 
->- 
+```base
+filters:
+  and:
+    - file.tags.contains("project")
+    - '!file.name.contains("template")'
+views:
+  - type: table
+    name: Prospect
+    filters:
+      and:
+        - state == ["prospect"]
+    order:
+      - file.name
+      - client
+      - Location
+      - Phone-number(s)
+      - form-entry
+      - processing-fee
+      - cataloged
+      - preliminary-requirement
+      - dateCreated
+      - last-outreach
+    sort:
+      - property: state
+        direction: ASC
+    columnSize:
+      note.client: 173
+      note.Phone-number(s): 215
+      note.preliminary-requirement: 104
+  - type: table
+    name: In-progress
+    filters:
+      and:
+        - status.containsAll("in-progress")
+    order:
+      - file.name
+      - client
+      - project-timeline
+      - progress
+      - execution-team
+    columnSize:
+      file.name: 445
+      note.progress: 470
+    cardSize: 350
+  - type: cards
+    name: Todo
+    filters:
+      and:
+        - status.containsAll("todo")
+    order:
+      - aliases
+      - client
+      - project-timeline
+      - execution-team
+      - progress
+    columnSize:
+      file.name: 451
+    cardSize: 300
+  - type: cards
+    name: Paused
+    filters:
+      and:
+        - file.ctime.date() == today()
+        - status.containsAll("in-progress")
+    order:
+      - aliases
+      - client
+      - Phone-number
+      - project-timeline
+      - execution-team
+      - progress
+    columnSize:
+      file.name: 451
+    cardSize: 300
+  - type: cards
+    name: Abandoned
+    filters:
+      and:
+        - file.ctime.date() == today()
+        - status.containsAll("in-progress")
+    order:
+      - aliases
+      - client
+      - Phone-number
+      - project-timeline
+      - execution-team
+      - progress
+    columnSize:
+      file.name: 451
+    cardSize: 300
+  - type: cards
+    name: Completed
+    filters:
+      and:
+        - file.ctime.date() == today()
+        - status.containsAll("in-progress")
+    order:
+      - aliases
+      - client
+      - Phone-number
+      - project-timeline
+      - execution-team
+      - progress
+    columnSize:
+      file.name: 451
+    cardSize: 300
+  - type: cards
+    name: Closed
+    filters:
+      and:
+        - file.ctime.date() == today()
+        - status.containsAll("in-progress")
+    order:
+      - aliases
+      - client
+      - Phone-number
+      - project-timeline
+      - execution-team
+      - progress
+    columnSize:
+      file.name: 451
+    cardSize: 300
+  - type: cards
+    name: Yet-to-close
+    filters:
+      and:
+        - file.ctime.date() == today()
+        - status.containsAll("in-progress")
+    order:
+      - aliases
+      - client
+      - Phone-number
+      - project-timeline
+      - execution-team
+      - progress
+    columnSize:
+      file.name: 451
+    cardSize: 300
+```
